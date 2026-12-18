@@ -1,0 +1,143 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "company_overview": "Postman is an API platform that simplifies each step of the API lifecycle and enables collaboration for building, testing, monitoring, and governing APIs. It provides tools such as collections, mock servers, monitoring, and AI‑driven agents to help developers and organizations ship APIs faster and more securely.",
+    "target_audience": "Developers, development teams, and enterprises that need to design, test, monitor, and manage APIs at scale.",
+    "contact_emails": [
+      "help@postman.com",
+      "info-jp@postman.com",
+      "info@postman.com"
+    ],
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO/Co-Founder",
+        "employer": "Postman",
+        "linkedin_url": "https://linkedin.com/in/abhinavasthana"
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "CTO/Co-Founder",
+        "employer": "Postman",
+        "linkedin_url": "https://linkedin.com/in/ankit-sobti"
+      },
+      {
+        "name": "Abhijit Kane",
+        "role": "Product Architect/Co-Founder",
+        "employer": "Postman",
+        "linkedin_url": "https://in.linkedin.com/in/abhijitkane"
+      }
+    ],
+    "data_confidence_score": 1.0,
+    "pages_crawled": [
+      "https://www.postman.com/",
+      "https://www.postman.com/pricing/",
+      "https://www.postman.com/company/press-media/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/contact-sales/"
+    ],
+    "token_usage": {
+      "input_tokens": 3548,
+      "output_tokens": 357,
+      "estimated_cost_usd": 0.000746
+    },
+    "errors": []
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "company_overview": "Supabase provides a fully managed Postgres‑based backend platform that includes databases, authentication, real‑time sync, storage, edge functions, and vector search. It enables developers and innovation teams to build, prototype, and scale applications quickly without managing infrastructure.",
+    "target_audience": "Developers, innovation teams, and enterprises that need a complete, scalable backend solution for web, mobile, and AI‑powered applications.",
+    "contact_emails": [],
+    "leadership": [
+      {
+        "name": "Paul Copplestone",
+        "role": "CEO & Co-Founder",
+        "employer": "Supabase",
+        "linkedin_url": "https://linkedin.com/in/paulcopplestone"
+      },
+      {
+        "name": "Rory Wilding",
+        "role": "Chief Operating Officer / CCO",
+        "employer": "Supabase",
+        "linkedin_url": "https://linkedin.com/in/rory-wilding-00297a45"
+      },
+      {
+        "name": "William Harmer",
+        "role": "CISO",
+        "employer": "Supabase",
+        "linkedin_url": null
+      },
+      {
+        "name": "Tracy Lane",
+        "role": "General Counsel",
+        "employer": "Supabase",
+        "linkedin_url": null
+      },
+      {
+        "name": "Craig Cannon",
+        "role": "Head of Developer Relations and Marketing",
+        "employer": "Supabase",
+        "linkedin_url": null
+      },
+      {
+        "name": "Chase Granberry",
+        "role": "Head of Elixir Dev",
+        "employer": "Supabase",
+        "linkedin_url": null
+      }
+    ],
+    "data_confidence_score": 0.8,
+    "pages_crawled": [
+      "https://supabase.com/",
+      "https://supabase.com/pricing",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/solutions/innovation-teams",
+      "https://supabase.com/company"
+    ],
+    "token_usage": {
+      "input_tokens": 5043,
+      "output_tokens": 747,
+      "estimated_cost_usd": 0.001205
+    },
+    "errors": []
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "company_overview": "Vapi provides a unified platform for building, deploying, and managing AI-powered voice agents, offering real-time monitoring, orchestration, and enterprise-grade configurability. The service handles infrastructure, telephony, and integrations, enabling rapid development from prompt to production.",
+    "target_audience": "Enterprises and development teams that need to create, scale, and manage voice agents for customer support, lead qualification, and appointment scheduling.",
+    "contact_emails": [],
+    "leadership": [
+      {
+        "name": "Jordan D.",
+        "role": "Founder, CEO",
+        "employer": "Vapi",
+        "linkedin_url": "https://www.linkedin.com/in/jordandearsley"
+      },
+      {
+        "name": "Nikhil Gupta",
+        "role": "Founder, CTO",
+        "employer": "Vapi",
+        "linkedin_url": null
+      }
+    ],
+    "data_confidence_score": 0.7,
+    "pages_crawled": [
+      "https://vapi.ai/",
+      "https://vapi.ai/pricing"
+    ],
+    "token_usage": {
+      "input_tokens": 3057,
+      "output_tokens": 502,
+      "estimated_cost_usd": 0.00076
+    },
+    "errors": [
+      "https://vapi.ai/about: 404 not found",
+      "https://vapi.ai/team: 404 not found",
+      "https://vapi.ai/company: 404 not found",
+      "https://vapi.ai/contact: 404 not found"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+playwright
+beautifulsoup4
+markdownify
+groq
+pydantic
+python-dotenv
+httpx
