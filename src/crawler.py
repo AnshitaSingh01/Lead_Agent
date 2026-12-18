@@ -16,7 +16,7 @@ class CrawlResult:
 
 
 async def fetch_page(browser: Browser, url: str, result: CrawlResult, retries: int = 1) -> list[str]:
-    """Page ka HTML save karta hai aur uske links return karta hai."""
+
     for attempt in range(retries + 1):
         page = None
         try:
@@ -25,7 +25,7 @@ async def fetch_page(browser: Browser, url: str, result: CrawlResult, retries: i
             try:
                 await page.wait_for_load_state("networkidle", timeout=5_000)
             except Exception:
-                pass  # kuch sites kabhi idle nahi hoti
+                pass  
 
             status = response.status if response else 0
             if status == 404:
@@ -51,7 +51,7 @@ async def fetch_page(browser: Browser, url: str, result: CrawlResult, retries: i
 
 
 def pick_links(links: list[str], domain: str) -> list[str]:
-    """Same domain ke relevant subpages, har keyword ka ek."""
+   
     chosen: dict[str, str] = {}
     for link in links:
         parsed = urlparse(link)
@@ -62,7 +62,7 @@ def pick_links(links: list[str], domain: str) -> list[str]:
         for keyword in KEYWORDS:
             if keyword in path and keyword not in chosen:
                 chosen[keyword] = f"{parsed.scheme}://{parsed.netloc}{path}"
-    # jo keyword nahi mila uske liye common path try karo
+    
     for keyword in KEYWORDS:
         chosen.setdefault(keyword, f"https://{domain}/{keyword}")
     return list(dict.fromkeys(chosen.values()))[: MAX_PAGES - 1]

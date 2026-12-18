@@ -1,31 +1,53 @@
 import asyncio
 import json
+import re
 import sys
-
-from dotenv import load_dotenv
 from urllib.parse import urlparse
 
-from src.cleaner import build_context,clean_html, extract_emails, extract_linkedin
+from dotenv import load_dotenv
+
+from src.cleaner import build_context, clean_html, extract_emails, extract_linkedin
 from src.crawler import crawl_domain
-from src.extractor import _match_linkedin, extract
-from src.models import CompanyResult , TeamMember
+from src.extractor import extract
+from src.models import CompanyResult, TeamMember
 from src.scoring import confidence
 from src.search import search
 
 DEFAULT_DOMAINS = ["postman.com", "supabase.com", "vapi.ai"]
 
+
 def only_employees(people: list[TeamMember], domain: str) -> list[TeamMember]:
+    """Keep only people whose employer matches the company domain."""
     company = domain.split(".")[0]
     return [p for p in people if company in p.employer.lower()]
+
+
 def on_team_pages(people: list[TeamMember], pages: dict[str, str]) -> list[TeamMember]:
+    """Keep only people named on an about/team/company page (drops testimonials)."""
     text = " ".join(
         clean_html(html)
         for url, html in pages.items()
         if urlparse(url).path.strip("/").split("/")[0] in ("about", "team", "company")
     ).lower()
     return [p for p in people if p.name.lower() in text]
+
+
+def profile_from_hits(name: str, hits: list[dict]) -> str | None:
+    """Find a LinkedIn profile URL from search hits, including /posts/ URLs."""
+    for h in hits:
+        url = h["url"]
+        if "linkedin.com" not in url or name.lower() not in h["title"].lower():
+            continue
+        if "/in/" in url:
+            return url.split("?")[0]
+        m = re.search(r"linkedin\.com/posts/([A-Za-z0-9-]+?)_", url)
+        if m:  # the username in a post URL points to the same profile
+            return f"https://www.linkedin.com/in/{m.group(1)}"
+    return None
+
+
 async def enrich_with_search(domain: str, result: CompanyResult) -> None:
-    """Bonus: missing founders aur LinkedIn URLs search se dhoondho."""
+    """Bonus step: find missing founders and LinkedIn URLs via web search."""
     company = domain.split(".")[0]
 
     has_founder = any(k in p.role.lower() for p in result.leadership for k in ("founder", "ceo"))
@@ -45,9 +67,8 @@ async def enrich_with_search(domain: str, result: CompanyResult) -> None:
             result.token_usage.estimated_cost_usd += usage.estimated_cost_usd
 
     for person in [p for p in result.leadership if not p.linkedin_url][:3]:
-        hits = await search(f"{person.name} {company} LinkedIn")
-        urls = {h["url"] for h in hits if company in f"{h['title']} {h['content']}".lower()}
-        person.linkedin_url = _match_linkedin(person.name, urls)
+        hits = await search(f'"{person.name}" {company} site:linkedin.com')
+        person.linkedin_url = profile_from_hits(person.name, hits)
 
 
 async def process(domain: str) -> CompanyResult:
@@ -61,7 +82,6 @@ async def process(domain: str) -> CompanyResult:
 
         result.status = "partial"
         html = " ".join(crawl.pages.values())
-       
         result.contact_emails = sorted(extract_emails(html))
 
         data, result.token_usage = await extract(build_context(crawl.pages), extract_linkedin(html))

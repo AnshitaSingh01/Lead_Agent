@@ -2,8 +2,8 @@
   {
     "domain": "postman.com",
     "status": "success",
-    "company_overview": "Postman is an API platform that simplifies each step of the API lifecycle and enables collaboration for building, testing, monitoring, and governing APIs. It provides tools such as collections, mock servers, monitoring, and AI‑driven agents to help developers and organizations ship APIs faster and more securely.",
-    "target_audience": "Developers, development teams, and enterprises that need to design, test, monitor, and manage APIs at scale.",
+    "company_overview": "Postman is an API platform that simplifies each step of the API lifecycle and streamlines collaboration for building, testing, and managing APIs. It provides tools for API discovery, testing, mocking, monitoring, CI integration, performance testing, and AI‑enabled agent workflows.",
+    "target_audience": "Developers, development teams, and enterprises that need to design, test, secure, and govern APIs at scale.",
     "contact_emails": [
       "help@postman.com",
       "info-jp@postman.com",
@@ -14,13 +14,13 @@
         "name": "Abhinav Asthana",
         "role": "CEO/Co-Founder",
         "employer": "Postman",
-        "linkedin_url": "https://linkedin.com/in/abhinavasthana"
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana"
       },
       {
         "name": "Ankit Sobti",
         "role": "CTO/Co-Founder",
         "employer": "Postman",
-        "linkedin_url": "https://linkedin.com/in/ankit-sobti"
+        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
       },
       {
         "name": "Abhijit Kane",
@@ -38,30 +38,30 @@
       "https://www.postman.com/company/contact-sales/"
     ],
     "token_usage": {
-      "input_tokens": 3548,
-      "output_tokens": 357,
-      "estimated_cost_usd": 0.000746
+      "input_tokens": 3536,
+      "output_tokens": 382,
+      "estimated_cost_usd": 0.00076
     },
     "errors": []
   },
   {
     "domain": "supabase.com",
     "status": "success",
-    "company_overview": "Supabase provides a fully managed Postgres‑based backend platform that includes databases, authentication, real‑time sync, storage, edge functions, and vector search. It enables developers and innovation teams to build, prototype, and scale applications quickly without managing infrastructure.",
-    "target_audience": "Developers, innovation teams, and enterprises that need a complete, scalable backend solution for web, mobile, and AI‑powered applications.",
+    "company_overview": "Supabase provides a fully managed Postgres‑based developer platform that includes database, authentication, real‑time sync, storage, edge functions, and vector embeddings, enabling developers to build and scale applications quickly. It offers auto‑generated REST and GraphQL APIs, enterprise‑grade security and compliance, and a suite of tools for both prototype and production workloads.",
+    "target_audience": "Developers, innovation teams, and enterprises seeking a complete backend platform to rapidly prototype, secure, and scale applications without managing infrastructure.",
     "contact_emails": [],
     "leadership": [
       {
         "name": "Paul Copplestone",
-        "role": "CEO & Co-Founder",
+        "role": "Co‑founder and CEO",
         "employer": "Supabase",
-        "linkedin_url": "https://linkedin.com/in/paulcopplestone"
+        "linkedin_url": "https://www.linkedin.com/in/paulcopplestone"
       },
       {
         "name": "Rory Wilding",
         "role": "Chief Operating Officer / CCO",
         "employer": "Supabase",
-        "linkedin_url": "https://linkedin.com/in/rory-wilding-00297a45"
+        "linkedin_url": "https://www.linkedin.com/in/rory-wilding-00297a45"
       },
       {
         "name": "William Harmer",
@@ -76,14 +76,14 @@
         "linkedin_url": null
       },
       {
-        "name": "Craig Cannon",
-        "role": "Head of Developer Relations and Marketing",
+        "name": "Chase Granberry",
+        "role": "Head of Elixir Development",
         "employer": "Supabase",
         "linkedin_url": null
       },
       {
-        "name": "Chase Granberry",
-        "role": "Head of Elixir Dev",
+        "name": "Craig Cannon",
+        "role": "Head of Developer Relations and Marketing",
         "employer": "Supabase",
         "linkedin_url": null
       }
@@ -97,30 +97,30 @@
       "https://supabase.com/company"
     ],
     "token_usage": {
-      "input_tokens": 5043,
-      "output_tokens": 747,
-      "estimated_cost_usd": 0.001205
+      "input_tokens": 5512,
+      "output_tokens": 806,
+      "estimated_cost_usd": 0.00131
     },
     "errors": []
   },
   {
     "domain": "vapi.ai",
     "status": "success",
-    "company_overview": "Vapi provides a unified platform for building, deploying, and managing AI-powered voice agents, offering real-time monitoring, orchestration, and enterprise-grade configurability. The service handles infrastructure, telephony, and integrations, enabling rapid development from prompt to production.",
-    "target_audience": "Enterprises and development teams that need to create, scale, and manage voice agents for customer support, lead qualification, and appointment scheduling.",
+    "company_overview": "Vapi offers a unified platform for building, deploying, and managing AI-powered voice agents that handle tasks such as lead qualification, customer support, and appointment scheduling. The platform provides enterprise‑grade features like real‑time monitoring, scalability, compliance, and integrated telephony infrastructure.",
+    "target_audience": "Enterprises and development teams that need to create and operate voice AI agents at scale.",
     "contact_emails": [],
     "leadership": [
       {
         "name": "Jordan D.",
         "role": "Founder, CEO",
         "employer": "Vapi",
-        "linkedin_url": "https://www.linkedin.com/in/jordandearsley"
+        "linkedin_url": "https://www.linkedin.com/in/vapi-ai"
       },
       {
         "name": "Nikhil Gupta",
         "role": "Founder, CTO",
         "employer": "Vapi",
-        "linkedin_url": null
+        "linkedin_url": "https://www.linkedin.com/in/aimresearch-ai"
       }
     ],
     "data_confidence_score": 0.7,
@@ -129,9 +129,9 @@
       "https://vapi.ai/pricing"
     ],
     "token_usage": {
-      "input_tokens": 3057,
-      "output_tokens": 502,
-      "estimated_cost_usd": 0.00076
+      "input_tokens": 3287,
+      "output_tokens": 499,
+      "estimated_cost_usd": 0.000792
     },
     "errors": [
       "https://vapi.ai/about: 404 not found",

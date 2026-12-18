@@ -9,7 +9,7 @@ EMAIL_RE = re.compile(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}")
 LINKEDIN_RE = re.compile(r"https?://(?:[a-z]+\.)?linkedin\.com/(?:in|company)/[A-Za-z0-9_%-]+")
 JUNK_EMAIL = ("example.", "sentry", "yourcompany", ".png", ".jpg", ".webp", ".svg")
 PRIORITY = ["about", "team", "company", "contact", "pricing"]
-MAX_TOTAL_CHARS = 16_000  # lagbhag 4k tokens
+MAX_TOTAL_CHARS = 16_000  
 
 
 def _decode(raw: str) -> str:
@@ -39,7 +39,7 @@ def clean_html(html: str) -> str:
 def _rank(url: str) -> int:
     path = url.split("://")[-1].partition("/")[2].lower()
     if not path:
-        return 0  # homepage sabse pehle
+        return 0  
     return next((i for i, k in enumerate(PRIORITY, 1) if k in path), len(PRIORITY) + 1)
 
 

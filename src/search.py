@@ -17,4 +17,4 @@ async def search(query: str) -> list[dict]:
             r.raise_for_status()
             return r.json().get("results", [])
     except (httpx.HTTPError, ValueError):
-        return []  # search fail ho to pipeline chalti rahe
+        return []  

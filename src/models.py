@@ -10,7 +10,7 @@ class TeamMember(BaseModel):
 
 
 class LLMExtraction(BaseModel):
-    """Sirf ye fields LLM bharega."""
+    
     company_overview: str = Field(description="Exactly 2 sentences on what the company does")
     target_audience: str = Field(description="Who the product is built for")
     leadership: list[TeamMember] = Field(
@@ -26,7 +26,7 @@ class TokenUsage(BaseModel):
 
 
 class CompanyResult(BaseModel):
-    """output.json mein har domain ka final record."""
+    """output.json - final record."""
     domain: str
     status: Literal["success", "partial", "failed"]
     company_overview: str | None = None

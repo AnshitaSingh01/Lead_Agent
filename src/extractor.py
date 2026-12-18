@@ -17,7 +17,7 @@ Leadership means people who work at THIS company. Exclude customers, testimonial
 
 
 def _strict(node):
-    """Pydantic schema ko strict mode ke hisaab se banata hai."""
+    
     if isinstance(node, dict):
         node.pop("default", None)
         if node.get("type") == "object":
@@ -62,7 +62,7 @@ async def extract(context: str, linkedin_urls: set[str]) -> tuple[LLMExtraction,
 
     for person in data.leadership:
         person.linkedin_url = _match_linkedin(person.name, linkedin_urls)
-        person.linkedin_url = None
+        
 
     u = completion.usage
     cost = (u.prompt_tokens * INPUT_PRICE + u.completion_tokens * OUTPUT_PRICE) / 1_000_000
